@@ -5,5 +5,12 @@ public class Main {
 
         int a = 1;
         System.out.println(a);
+
+        task3();
+
+    }
+
+    private static void task3() {
+        System.out.println("Test");
     }
 }
