@@ -104,6 +104,7 @@ public class TaskVariant2 {
         System.out.println("Перевернутый массив " + Arrays.toString(massive));
     }
 
+
     // Задача 6. Проверка возрастающего массива
     private static void IncreasindArray(int[] massive) {
         boolean Flag = true;
