@@ -143,7 +143,6 @@ public class TaskVariant1 {
             }
             massivePlusOne[i] = 0;
         }
-
         int[] newMassive = new int[massivePlusOne.length + 1];
         newMassive[0] = 1;
         return newMassive;
